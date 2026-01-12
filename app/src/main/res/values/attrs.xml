@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AppCompatTextView">
+        <attr name="autoSizeTextType" format="enum">
+            <enum name="none" value="0" />
+            <enum name="uniform" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>

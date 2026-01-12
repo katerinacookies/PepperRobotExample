@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/pigImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerInside"
+        android:src="@drawable/leavinghome" />
+
+    <LinearLayout
+        android:id="@+id/quizLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:background="#FFFFFF"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Коя къща се оказа най-здрава?"
+            android:textSize="30sp"
+            android:textColor="#000000" />
+
+        <Button android:id="@+id/btn1" android:layout_width="200dp" android:layout_height="wrap_content" android:text="Сламената" />
+        <Button android:id="@+id/btn2" android:layout_width="200dp" android:layout_height="wrap_content" android:text="Дървената" />
+        <Button android:id="@+id/btn3" android:layout_width="200dp" android:layout_height="wrap_content" android:text="Тухлената" />
+    </LinearLayout>
+</RelativeLayout>
