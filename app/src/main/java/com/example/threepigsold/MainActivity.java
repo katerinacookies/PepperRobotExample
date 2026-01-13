@@ -51,7 +51,7 @@ public class MainActivity extends AppCompatActivity implements RobotLifecycleCal
         this.qiContext = context;
         Log.i("PigsDebug", "ROBOT IS CONNECTED");
 
-        runAnimation(R.raw.tryy);
+        //runAnimation(R.raw.tryy);
 
         // Start the audio chain of the story
         playNextAudio();
@@ -100,7 +100,18 @@ public class MainActivity extends AppCompatActivity implements RobotLifecycleCal
         // --- 2. ANIMATIONS (movements) ---
         // Using custom animations saved in res/raw
         if (step == 0) {
-            runAnimation(R.raw.tryy);
+            runAnimation(R.raw.talk);
+        } else if (step == 1){
+            runAnimation(R.raw.oldestpig);
+        }
+        else if (step == 2) {
+            runAnimation(R.raw.requestmaterials);
+        } else if (step == 3) {
+            runAnimation(R.raw.oldbuiltahouse);
+        } else if (step == 4) {
+            runAnimation(R.raw.requestmaterials);
+        } else if (step == 5) {
+            runAnimation(R.raw.badwolf);
         } else if (step == 6) {
             runAnimation(R.raw.tryy);
         } else if (step == 27) {
